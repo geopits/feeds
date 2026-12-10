@@ -5,7 +5,7 @@
     <link>https://www.geopits.com/blog</link>
     <description>MySQL how-tos, performance tuning and incident write-ups from the Geopits DBA team.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 GMT</lastBuildDate>
     <atom:link href="https://geopits.github.io/feeds/mysql.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>How a Single Unfiltered Date Condition Crashed a GCP Cloud SQL Instance</title>
@@ -53,7 +53,7 @@
       <guid isPermaLink="true">https://www.geopits.com/blog/designing-a-reliable-mysql-backup-and-point-in-time-recovery-strategy-with-percona-xtrabackup</guid>
       <pubDate>Tue, 17 Feb 2026 05:00:00 GMT</pubDate>
       <category>MySQL</category>
-      <description>Design a reliable MySQL backup and point-in-time recovery strategy using Percona XtraBackup, with configuration best practices.</description>
+      <description>Design a reliable MySQL backup and point-in-time recovery strategy using Percona XtraBackup, with configuration best practices. Geopits's DBAs explain.</description>
     </item>
     <item>
       <title>Performance Tuning MySQL with InnoDB Parameters</title>
@@ -61,7 +61,7 @@
       <guid isPermaLink="true">https://www.geopits.com/blog/performance-tuning-mysql-with-innodb-parameters</guid>
       <pubDate>Tue, 01 Apr 2025 05:00:00 GMT</pubDate>
       <category>MySQL</category>
-      <description>Learn how to tune key InnoDB parameters in MySQL to improve throughput, reduce latency, and optimize resource usage.</description>
+      <description>Learn how to tune key InnoDB parameters in MySQL to improve throughput, reduce latency, and optimize resource usage. Geopits's expert DBA team explains.</description>
     </item>
     <item>
       <title>A Practical Approach to MySQL Replication for Scalability</title>
@@ -69,7 +69,7 @@
       <guid isPermaLink="true">https://www.geopits.com/blog/a-practical-approach-to-mysql-replication-for-scalability</guid>
       <pubDate>Sat, 01 Feb 2025 05:00:00 GMT</pubDate>
       <category>MySQL</category>
-      <description>A practical guide to setting up MySQL replication for scalability, covering strategies, configuration tips, and common pitfalls to avoid.</description>
+      <description>A practical guide to setting up MySQL replication for scalability, covering strategies, configuration tips, and common pitfalls to avoid. Learn more.</description>
     </item>
   </channel>
 </rss>
