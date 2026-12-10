@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Geopits MySQL Blog</title>
+    <link>https://www.geopits.com/blog</link>
+    <description>MySQL how-tos, performance tuning and incident write-ups from the Geopits DBA team.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 10 Dec 2026 05:30:00 GMT</lastBuildDate>
+    <atom:link href="https://geopits.github.io/feeds/mysql.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How a Single Unfiltered Date Condition Crashed a GCP Cloud SQL Instance</title>
+      <link>https://www.geopits.com/blog/gcp-cloud-sql-mysql-outage-root-cause-analysis</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/gcp-cloud-sql-mysql-outage-root-cause-analysis</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>Root cause analysis of a GCP Cloud SQL MySQL outage: an unbounded date filter forced a full table scan. Learn why the fix was not an index.</description>
+    </item>
+    <item>
+      <title>How to Back Up and Restore a MySQL Database with mysqldump</title>
+      <link>https://www.geopits.com/blog/mysql-backup-and-restore-with-mysqldump</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/mysql-backup-and-restore-with-mysqldump</guid>
+      <pubDate>Tue, 24 Nov 2026 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>Back up a MySQL database with mysqldump, verify the file, and restore it into a separate database. Commands, checks and limits to know.</description>
+    </item>
+    <item>
+      <title>Database Tiering on AWS: Archiving MySQL Data to Amazon S3 as Parquet</title>
+      <link>https://www.geopits.com/blog/mysql-database-tiering-aws-s3-parquet</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/mysql-database-tiering-aws-s3-parquet</guid>
+      <pubDate>Tue, 24 Nov 2026 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>Archive old MySQL rows from Amazon RDS to S3 as Parquet with Step Functions, Glue and Athena, and verify before any delete. A DBA walkthrough.</description>
+    </item>
+    <item>
+      <title>RDS Capacity Reservations for Database Migration Cutovers</title>
+      <link>https://www.geopits.com/blog/rds-capacity-reservations-database-migration-cutover-walkthrough</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/rds-capacity-reservations-database-migration-cutover-walkthrough</guid>
+      <pubDate>Sun, 22 Nov 2026 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>Reserve RDS and Aurora capacity for a database migration cutover, with a step-by-step walkthrough from the console.</description>
+    </item>
+    <item>
+      <title>MySQL 26.10 Health Monitor in Community Edition: A DBA Walkthrough</title>
+      <link>https://www.geopits.com/blog/mysql-26-10-health-monitor-community-edition-dba-walkthrough</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/mysql-26-10-health-monitor-community-edition-dba-walkthrough</guid>
+      <pubDate>Fri, 20 Nov 2026 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>Check the exact MySQL version with VERSION_WITH_UPDATE(), then see Health Monitor disk and memory checks and disk forecasting on Linux.</description>
+    </item>
+    <item>
+      <title>Designing a Reliable MySQL Backup and Point-in-Time Recovery Strategy with Percona XtraBackup</title>
+      <link>https://www.geopits.com/blog/designing-a-reliable-mysql-backup-and-point-in-time-recovery-strategy-with-percona-xtrabackup</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/designing-a-reliable-mysql-backup-and-point-in-time-recovery-strategy-with-percona-xtrabackup</guid>
+      <pubDate>Tue, 17 Feb 2026 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>Design a reliable MySQL backup and point-in-time recovery strategy using Percona XtraBackup, with configuration best practices.</description>
+    </item>
+    <item>
+      <title>Performance Tuning MySQL with InnoDB Parameters</title>
+      <link>https://www.geopits.com/blog/performance-tuning-mysql-with-innodb-parameters</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/performance-tuning-mysql-with-innodb-parameters</guid>
+      <pubDate>Tue, 01 Apr 2025 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>Learn how to tune key InnoDB parameters in MySQL to improve throughput, reduce latency, and optimize resource usage.</description>
+    </item>
+    <item>
+      <title>A Practical Approach to MySQL Replication for Scalability</title>
+      <link>https://www.geopits.com/blog/a-practical-approach-to-mysql-replication-for-scalability</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/a-practical-approach-to-mysql-replication-for-scalability</guid>
+      <pubDate>Sat, 01 Feb 2025 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>A practical guide to setting up MySQL replication for scalability, covering strategies, configuration tips, and common pitfalls to avoid.</description>
+    </item>
+  </channel>
+</rss>

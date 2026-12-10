@@ -1,0 +1,5 @@
+# Posts that never go in the MySQL feed: one blog slug per line
+# (the part of the URL after /blog/).
+# Planet MySQL rejects content that promotes other databases, so keep
+# comparisons and migrations away from MySQL out of the feed.
+medallion-architecture-explained-a-hands-on-guide-to-star-schema-for-bi-reporting

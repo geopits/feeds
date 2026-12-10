@@ -1,0 +1,4 @@
+# Posts that always go in the MySQL feed: one blog slug per line
+# (the part of the URL after /blog/).
+gcp-cloud-sql-mysql-outage-root-cause-analysis
+rds-capacity-reservations-database-migration-cutover-walkthrough
