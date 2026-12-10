@@ -9,6 +9,7 @@ on:
       - "include.txt"
       - "exclude.txt"
       - "scripts/**"
+      - ".github/workflows/**"
 
 permissions:
   contents: write
