@@ -1209,17 +1209,6 @@
     "comparison": true,
     "mysql": false
   },
-  "https://www.geopits.com/blog/mysql-to-velodb-vs-clickhouse-data-migration-cdc-backup": {
-    "url": "https://www.geopits.com/blog/mysql-to-velodb-vs-clickhouse-data-migration-cdc-backup",
-    "slug": "mysql-to-velodb-vs-clickhouse-data-migration-cdc-backup",
-    "title": "Data Migration & CDC from MySQL to VeloDB vs ClickHouse: Data Migration & CDC Compared",
-    "description": "Compare MySQL to VeloDB Cloud and MySQL to ClickHouse for data migration and real-time CDC streaming. See setup, sync, and ease of use side by side.",
-    "date": "2026-10-16T05:00:00+00:00",
-    "mysql_mentions": 36,
-    "other_db_mentions": 1,
-    "comparison": true,
-    "mysql": false
-  },
   "https://www.geopits.com/blog/mysql-vs-ms-sql-server-key-similarities-and-differences": {
     "url": "https://www.geopits.com/blog/mysql-vs-ms-sql-server-key-similarities-and-differences",
     "slug": "mysql-vs-ms-sql-server-key-similarities-and-differences",
