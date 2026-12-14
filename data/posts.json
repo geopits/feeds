@@ -98,6 +98,17 @@
     "comparison": false,
     "mysql": false
   },
+  "https://www.geopits.com/blog/aes-256-customer-managed-tde-azure-sql-database": {
+    "url": "https://www.geopits.com/blog/aes-256-customer-managed-tde-azure-sql-database",
+    "slug": "aes-256-customer-managed-tde-azure-sql-database",
+    "title": "How to Configure AES-256 Customer-Managed TDE in Azure SQL Database",
+    "description": "Set up an AES-256 customer-managed TDE protector in Azure SQL Database with Key Vault Premium, then verify it in T-SQL. A step-by-step DBA lab.",
+    "date": "2026-12-10T05:00:00+00:00",
+    "mysql_mentions": 0,
+    "other_db_mentions": 11,
+    "comparison": false,
+    "mysql": false
+  },
   "https://www.geopits.com/blog/ai-data-readiness-enterprise-guide": {
     "url": "https://www.geopits.com/blog/ai-data-readiness-enterprise-guide",
     "slug": "ai-data-readiness-enterprise-guide",
@@ -901,6 +912,17 @@
     "comparison": false,
     "mysql": false
   },
+  "https://www.geopits.com/blog/managed-dba-onboarding-first-30-days": {
+    "url": "https://www.geopits.com/blog/managed-dba-onboarding-first-30-days",
+    "slug": "managed-dba-onboarding-first-30-days",
+    "title": "Onboarding a Managed DBA Provider: What the First 30 Days Look Like",
+    "description": "Managed DBA onboarding in 30 days: access, baseline, monitoring, runbooks and a day-30 roadmap, week by week. A practical guide from Geopits.",
+    "date": "2026-12-11T05:00:00+00:00",
+    "mysql_mentions": 2,
+    "other_db_mentions": 8,
+    "comparison": false,
+    "mysql": false
+  },
   "https://www.geopits.com/blog/managed-dba-services-guide": {
     "url": "https://www.geopits.com/blog/managed-dba-services-guide",
     "slug": "managed-dba-services-guide",
@@ -1176,6 +1198,17 @@
     "comparison": false,
     "mysql": true
   },
+  "https://www.geopits.com/blog/mysql-8-0-end-of-life-guide-to-upgrading-to-mysql-8-4-lts": {
+    "url": "https://www.geopits.com/blog/mysql-8-0-end-of-life-guide-to-upgrading-to-mysql-8-4-lts",
+    "slug": "mysql-8-0-end-of-life-guide-to-upgrading-to-mysql-8-4-lts",
+    "title": "MySQL 8.0 End of Life: Why and How to Move to MySQL 8.4 LTS",
+    "description": "MySQL 8.0 reached EOL on April 30, 2026. Learn what changes in MySQL 8.4 LTS, RDS Extended Support costs, and our 7-step zero-downtime upgrade framework.",
+    "date": "2026-12-11T05:00:00+00:00",
+    "mysql_mentions": 79,
+    "other_db_mentions": 4,
+    "comparison": false,
+    "mysql": true
+  },
   "https://www.geopits.com/blog/mysql-backup-and-restore-with-mysqldump": {
     "url": "https://www.geopits.com/blog/mysql-backup-and-restore-with-mysqldump",
     "slug": "mysql-backup-and-restore-with-mysqldump",
@@ -1429,6 +1462,17 @@
     "comparison": false,
     "mysql": false
   },
+  "https://www.geopits.com/blog/remote-dba-security-access-control-audit": {
+    "url": "https://www.geopits.com/blog/remote-dba-security-access-control-audit",
+    "slug": "remote-dba-security-access-control-audit",
+    "title": "Remote DBA Security: How Database Access Is Controlled and Audited",
+    "description": "How a remote DBA provider controls and audits database access: named accounts, least-privilege roles, MFA, credential vaults and session logs. A guide from Geopits.",
+    "date": "2026-10-23T05:00:00+00:00",
+    "mysql_mentions": 2,
+    "other_db_mentions": 7,
+    "comparison": false,
+    "mysql": false
+  },
   "https://www.geopits.com/blog/security-features-in-mongo-db": {
     "url": "https://www.geopits.com/blog/security-features-in-mongo-db",
     "slug": "security-features-in-mongo-db",
@@ -1492,6 +1536,17 @@
     "date": "2021-04-01T05:00:00+00:00",
     "mysql_mentions": 0,
     "other_db_mentions": 4,
+    "comparison": false,
+    "mysql": false
+  },
+  "https://www.geopits.com/blog/sql-index-how-indexing-works": {
+    "url": "https://www.geopits.com/blog/sql-index-how-indexing-works",
+    "slug": "sql-index-how-indexing-works",
+    "title": "SQL Index Explained: What Is an Index in SQL and How It Works?",
+    "description": "What is an index in SQL? Learn how an SQL index works, how to create one, and see types and examples of database indexing, including clustered vs non-clustered.",
+    "date": "2026-10-21T05:00:00+00:00",
+    "mysql_mentions": 1,
+    "other_db_mentions": 2,
     "comparison": false,
     "mysql": false
   },

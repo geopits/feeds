@@ -5,8 +5,16 @@
     <link>https://www.geopits.com/blog</link>
     <description>MySQL how-tos, performance tuning and incident write-ups from the Geopits DBA team.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 GMT</lastBuildDate>
     <atom:link href="https://geopits.github.io/feeds/mysql.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MySQL 8.0 End of Life: Why and How to Move to MySQL 8.4 LTS</title>
+      <link>https://www.geopits.com/blog/mysql-8-0-end-of-life-guide-to-upgrading-to-mysql-8-4-lts</link>
+      <guid isPermaLink="true">https://www.geopits.com/blog/mysql-8-0-end-of-life-guide-to-upgrading-to-mysql-8-4-lts</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
+      <category>MySQL</category>
+      <description>MySQL 8.0 reached EOL on April 30, 2026. Learn what changes in MySQL 8.4 LTS, RDS Extended Support costs, and our 7-step zero-downtime upgrade framework.</description>
+    </item>
     <item>
       <title>How a Single Unfiltered Date Condition Crashed a GCP Cloud SQL Instance</title>
       <link>https://www.geopits.com/blog/gcp-cloud-sql-mysql-outage-root-cause-analysis</link>
